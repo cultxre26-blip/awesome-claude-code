@@ -33,6 +33,7 @@ The founder is actively building the product and these launch ideas now.
 - Offer: "Founding Family" plan at $399/year paid upfront, capped at 20 spots, 30-day money-back guarantee; $49/month as the fallback.
 - Week targets: wk1 site + Stripe checkout + demo video + list of 100 parents; wk2 warm outreach (25 conversations, 8 demos); wk3 first 3 paying; wk4 communities; wk5 referrals (6 paying); wk6 partner channel (planners, coaches, creators); wk7 9 paying; wk8 12 paying + review.
 - Funnel assumptions to replace with real data: about 300 reached, 60 conversations, 30 demos, 12 paying. If under 25% of demos buy by week 4, fix the offer or product before doing more outreach.
+- Week 1 drafts (offer page text, outreach messages, demo video script, list-building steps) are in plans/week-1-assets.md.
 - Each week, ask for the scoreboard (messages, conversations, demos, paying families, cash collected, reasons for no) and compare it with the targets.
 
 ## Still unknown (ask when a decision depends on it)
