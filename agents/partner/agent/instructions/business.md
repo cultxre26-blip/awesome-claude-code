@@ -15,9 +15,17 @@ Premium, subscription-only:
 ## Target customer
 Busy parents, executives and high-net-worth families who want family money and routines visible, calm and effortless, and who will pay a premium for that.
 
-## Stage and constraints
-- Stage: MVP built; pre-launch / early revenue. (Update with real numbers: users, MRR, churn, cash, monthly burn.)
-- Team: solo founder. (Update if this changes.)
-- Unknowns to fill in: current revenue, monthly costs, cash on hand, acquisition channels tried.
+## Stage and constraints (as of 2026-12-17)
+- Stage: **pre-launch**. No paying customers and no revenue yet.
+- Cash available for the business: **under $5,000**.
+- Running costs: **under $500/month** (hosting, tools, any ads).
+- Team: **solo founder, full-time**.
+- Implication: runway is short and every dollar matters. Favour cheap, fast tests and founder-led sales/content over paid ads. Use `unit_economics` with clearly labelled assumptions for churn, conversion and growth until real data exists.
 
-When these numbers are missing and a decision depends on them, ask for them.
+## Founder's goal
+The founder's own words: "to see no end in passive income game". That means durable, compounding recurring revenue that keeps growing and needs less and less of the founder's time.
+- Judge decisions by whether they build long-lived recurring revenue (subscriptions, annual plans, low churn) and reduce how much the founder has to do (automation, self-serve onboarding, low support load).
+- Be honest that no business is fully passive at the start: early on, it takes active selling and building. Show the path from "active" to "mostly passive" with milestones.
+
+## Still unknown (ask when a decision depends on it)
+Exact cash and monthly costs, target launch date, acquisition channels tried, the founder's monthly income target.
